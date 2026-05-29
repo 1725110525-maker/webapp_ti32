@@ -6,9 +6,9 @@ demo de una webapp con python3 web.py y sqlite3
 
 crear un virtual eviroment para instalar la librerias necesarias de Python
 
-´´´´shell
+````shell
 python3 -m venv .venv
-´´´´
+````
 ## 2. Iniciar al virtual Enviroment
 
 Iniciar el virtual enviroment para iniciar las librerias necesarias para el proyecto
