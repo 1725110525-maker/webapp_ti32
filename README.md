@@ -13,9 +13,9 @@ python3 -m venv .venv
 
 Iniciar el virtual enviroment para iniciar las librerias necesarias para el proyecto
 
-´´´´shell 
+''''shell 
 source .venv/bin/activate
-´´´´
+''''
 ## 3. Actualizar **PIP**
 
 Actualizar el instalador de paquetes de Python **pip**
